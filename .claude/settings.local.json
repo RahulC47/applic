@@ -1,7 +1,25 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)"
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
+      "Bash(npm install *)",
+      "Bash(npx shadcn@latest init -d)",
+      "Bash(npx shadcn@latest add card tabs dialog input label textarea select badge avatar dropdown-menu separator sheet tooltip switch calendar popover command -y)",
+      "Bash(npx prisma *)",
+      "Bash(npx tsc *)",
+      "Bash(node -e \"const p = require\\('./src/generated/prisma/client'\\); console.log\\(Object.keys\\(p\\).slice\\(0,5\\)\\)\")",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); console.log\\(Object.keys\\(l\\).filter\\(k => k.toLowerCase\\(\\).includes\\('linked'\\) || k.toLowerCase\\(\\).includes\\('twit'\\) || k.toLowerCase\\(\\).includes\\('youtu'\\) || k.toLowerCase\\(\\).includes\\('insta'\\)\\).join\\(', '\\)\\)\")",
+      "Bash(node -e \"import\\('lucide-react'\\).then\\(l => console.log\\(Object.keys\\(l\\).filter\\(k => /linkedin|twitter|youtube|instagram/i.test\\(k\\)\\).join\\(', '\\)\\)\\)\")",
+      "Bash(npx next *)",
+      "Bash(npm run *)",
+      "mcp__Claude_Preview__preview_start",
+      "PowerShell($bytes = [System.IO.File]::ReadAllBytes\\(\"C:\\\\Users\\\\Rahul C\\\\Downloads\\\\social\\\\.env\"\\); \"First 3 bytes: $\\($bytes[0]\\) $\\($bytes[1]\\) $\\($bytes[2]\\)\")",
+      "PowerShell(cd \"C:\\\\Users\\\\Rahul C\\\\Downloads\\\\social\"; Start-Process -FilePath \"npm\" -ArgumentList \"run\",\"dev\" -NoNewWindow -RedirectStandardOutput \"$env:TEMP\\\\nextjs-out.txt\" -RedirectStandardError \"$env:TEMP\\\\nextjs-err.txt\")",
+      "PowerShell(cd \"C:\\\\Users\\\\Rahul C\\\\Downloads\\\\social\"; $job = Start-Job -ScriptBlock { cd \"C:\\\\Users\\\\Rahul C\\\\Downloads\\\\social\"; npm run dev 2>&1 }; Start-Sleep -Seconds 12; Receive-Job $job | Select-Object -Last 25; $job | Stop-Job)",
+      "PowerShell(Invoke-RestMethod -Uri \"http://localhost:3001/api/auth/register\" -Method POST -ContentType \"application/json\" -Body '{\"name\":\"Test User\",\"email\":\"test@example.com\",\"password\":\"testpassword123\"}')",
+      "PowerShell(Start-Sleep -Seconds 3; try { Invoke-RestMethod -Uri \"http://localhost:3000/api/auth/register\" -Method POST -ContentType \"application/json\" -Body '{\"name\":\"Test User\",\"email\":\"test@example.com\",\"password\":\"testpassword123\"}' -TimeoutSec 15 } catch { $_.Exception.Response.GetResponseStream\\(\\) | % { $reader = New-Object System.IO.StreamReader\\($_\\); $reader.ReadToEnd\\(\\) } })",
+      "PowerShell(try { Invoke-RestMethod -Uri \"http://localhost:3000/api/connections/status\" -TimeoutSec 15 | ConvertTo-Json -Depth 5 } catch { $_.Exception.Message })",
+      "PowerShell(Select-String -Path \"C:\\\\Users\\\\Rahul C\\\\Downloads\\\\social\\\\prisma\\\\schema.prisma\" -Pattern \"enum Platform\" -Context 0,10 | ForEach-Object { $_.Line; $_.Context.PostContext })"
     ]
   }
 }
